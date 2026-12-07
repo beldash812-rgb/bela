@@ -1,0 +1,332 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modo Emergencia — Huamanga Previene</title>
+  <link rel="manifest" href="../huamanga-previene-inicio/manifest.webmanifest">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="82148236eb53cd3e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C2410C',
+        'on-accent': '#FFFFFF',
+        'accent-container': '#FFEDE7',
+        'on-accent-container': '#7F2B00',
+        'sky-highlight': '#0284C7',
+        'sky-soft': '#E7F2FF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#00182C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0C2D48',
+        'light-on-primary-container': '#E9F1FF',
+        'light-secondary': '#006398',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E7F2FF',
+        'light-on-secondary-container': '#003351',
+        'light-tertiary': '#C2410C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE7',
+        'light-on-tertiary-container': '#7F2B00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FB',
+        'light-on-background': '#1A1C1E',
+        'light-surface': '#FAF9FB',
+        'light-surface-dim': '#DAD9DC',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F6',
+        'light-surface-container': '#EEEDF0',
+        'light-surface-container-high': '#E9E8EA',
+        'light-surface-container-highest': '#E3E2E5',
+        'light-on-surface': '#1A1C1E',
+        'light-surface-variant': '#DFE2EA',
+        'light-on-surface-variant': '#43474D',
+        'light-outline': '#73777E',
+        'light-outline-variant': '#C3C7CE',
+        'light-inverse-surface': '#2F3033',
+        'light-inverse-on-surface': '#F1F0F3',
+        'light-inverse-primary': '#ACC9EB',
+        'dark-primary': '#ACC9EB',
+        'dark-on-primary': '#13324E',
+        'dark-primary-container': '#0C2D48',
+        'dark-on-primary-container': '#CFE4FF',
+        'dark-secondary': '#93CCFF',
+        'dark-on-secondary': '#003351',
+        'dark-secondary-container': '#004B73',
+        'dark-on-secondary-container': '#E7F2FF',
+        'dark-tertiary': '#FFB599',
+        'dark-on-tertiary': '#5A1C00',
+        'dark-tertiary-container': '#7F2B00',
+        'dark-on-tertiary-container': '#FFDBCE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121315',
+        'dark-on-background': '#E3E2E5',
+        'dark-surface': '#121315',
+        'dark-surface-dim': '#121315',
+        'dark-surface-bright': '#38393B',
+        'dark-surface-container-lowest': '#0D0E10',
+        'dark-surface-container-low': '#1A1C1E',
+        'dark-surface-container': '#1E2022',
+        'dark-surface-container-high': '#292A2C',
+        'dark-surface-container-highest': '#343537',
+        'dark-on-surface': '#E3E2E5',
+        'dark-surface-variant': '#43474D',
+        'dark-on-surface-variant': '#C3C7CE',
+        'dark-outline': '#8D9198',
+        'dark-outline-variant': '#43474D',
+        'dark-inverse-surface': '#E3E2E5',
+        'dark-inverse-on-surface': '#2F3033',
+        'dark-inverse-primary': '#44617E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-light-primary text-light-on-primary font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-primary text-light-on-primary">
+
+    <!-- Barra Superior de Emergencia -->
+    <header class="bg-light-primary-container border-b border-light-error px-4 py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2 min-w-0">
+        <span class="material-symbols-outlined text-light-error-container text-headline-md shrink-0" aria-hidden="true">emergency</span>
+        <div class="min-w-0">
+          <h1 class="font-headline text-title-lg text-light-on-primary leading-tight">MODO EMERGENCIA</h1>
+          <p class="font-body text-body-sm text-light-on-primary-container">Huamanga Previene · Alto contraste</p>
+        </div>
+      </div>
+      <span id="em-conn-badge" class="px-2.5 py-1 rounded-full bg-light-error text-light-on-error font-label text-label-sm shrink-0">SIN INTERNET</span>
+    </header>
+
+    <main class="flex-1 px-4 py-5 flex flex-col gap-5 max-w-md mx-auto w-full">
+
+      <!-- Estado de Última Sincronización -->
+      <div class="rounded-md bg-light-primary-container border border-light-outline p-3.5 flex items-center justify-between gap-2">
+        <div>
+          <span class="font-label text-label-sm text-light-on-primary-container">Última sincronización local</span>
+          <p id="em-sync-time" class="font-mono text-mono-md text-light-on-primary mt-0.5">07 dic 2026 · 06:20</p>
+        </div>
+        <span class="material-symbols-outlined text-sky-highlight text-headline-sm" aria-hidden="true">offline_pin</span>
+      </div>
+
+      <!-- Acciones Críticas Grandes -->
+      <section aria-label="Acciones rápidas de emergencia" class="flex flex-col gap-3">
+        <a href="../huamanga-previene-inicio/HuamangaPrevieneInicio.html" class="w-full py-4 px-5 rounded-md bg-accent text-on-accent font-headline text-title-lg flex items-center justify-between gap-3 hover:bg-light-tertiary transition-colors duration-state-change">
+          <span class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">add_alert</span>
+            <span>CREAR REPORTE OFFLINE</span>
+          </span>
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+        </a>
+
+        <a href="../huamanga-previene-inicio/HuamangaPrevieneInicio.html" class="w-full py-4 px-5 rounded-md bg-light-secondary text-light-on-secondary font-headline text-title-lg flex items-center justify-between gap-3 hover:bg-sky-highlight transition-colors duration-state-change">
+          <span class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">map</span>
+            <span>CONSULTAR MAPA OFFLINE</span>
+          </span>
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+        </a>
+
+        <a href="../guia-seguridad/GuiaSeguridad.html" class="w-full py-4 px-5 rounded-md bg-light-surface-container-lowest text-light-primary font-headline text-title-lg flex items-center justify-between gap-3 hover:bg-light-secondary-container transition-colors duration-state-change">
+          <span class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-headline-md" aria-hidden="true">health_and_safety</span>
+            <span>GUÍA DE SEGURIDAD</span>
+          </span>
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+        </a>
+      </section>
+
+      <!-- Reglas Clave Inmediatas -->
+      <section class="rounded-md bg-light-primary-container border border-light-outline p-4 flex flex-col gap-2">
+        <h2 class="font-title text-title-md text-light-on-primary">Prioridad inmediata</h2>
+        <ul class="flex flex-col gap-1.5 font-body text-body-md text-light-on-primary-container list-disc pl-5">
+          <li>Busca una zona alta y segura lejos de cauces.</li>
+          <li>No cruces calles inundadas ni corrientes de agua.</li>
+          <li>Aléjate de postes y cables eléctricos caídos.</li>
+        </ul>
+      </section>
+
+      <!-- Contactos de Emergencia y SMS -->
+      <section class="rounded-md bg-light-primary-container border border-light-outline p-4 flex flex-col gap-3">
+        <h2 class="font-title text-title-md text-light-on-primary">Contactos de emergencia</h2>
+        <div class="flex flex-col gap-2">
+          <a href="tel:116" class="px-4 py-3 rounded bg-light-surface-container-lowest text-light-primary font-label text-label-lg flex items-center justify-between hover:bg-light-secondary-container">
+            <span>Bomberos del Perú · 116</span>
+            <span class="material-symbols-outlined" aria-hidden="true">call</span>
+          </a>
+          <a href="tel:105" class="px-4 py-3 rounded bg-light-surface-container-lowest text-light-primary font-label text-label-lg flex items-center justify-between hover:bg-light-secondary-container">
+            <span>Policía Nacional · 105</span>
+            <span class="material-symbols-outlined" aria-hidden="true">call</span>
+          </a>
+          <a href="tel:115" class="px-4 py-3 rounded bg-light-surface-container-lowest text-light-primary font-label text-label-lg flex items-center justify-between hover:bg-light-secondary-container">
+            <span>Defensa Civil / INDECI · 115</span>
+            <span class="material-symbols-outlined" aria-hidden="true">call</span>
+          </a>
+        </div>
+        <button type="button" onclick="prepareSMS()" class="w-full py-3 px-4 rounded border border-light-outline-variant bg-light-primary text-light-on-primary font-label text-label-md flex items-center justify-center gap-2 hover:bg-light-secondary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">sms</span>
+          <span>Preparar SMS con ubicación</span>
+        </button>
+        <p class="font-body text-body-sm text-light-on-primary-container">
+          Llamadas y SMS requieren cobertura celular. El SMS se prepara en tu app y no se envía sin tu confirmación.
+        </p>
+      </section>
+
+      <!-- Señales Locales (Vibración y Sonido) -->
+      <section class="rounded-md bg-light-primary-container border border-light-outline p-4 flex flex-col gap-3">
+        <h2 class="font-title text-title-md text-light-on-primary">Señales locales del dispositivo</h2>
+        <div class="grid grid-cols-2 gap-2.5">
+          <button type="button" onclick="doVibrate()" class="py-2.5 px-3 rounded bg-light-surface-container-lowest text-light-primary font-label text-label-md flex items-center justify-center gap-1.5">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">vibration</span>
+            <span>Vibrar</span>
+          </button>
+          <button type="button" id="em-sound-btn" onclick="toggleSound()" class="py-2.5 px-3 rounded bg-light-error text-light-on-error font-label text-label-md flex items-center justify-center gap-1.5">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">volume_up</span>
+            <span>Señal sonora</span>
+          </button>
+        </div>
+        <p id="em-signal-msg" class="font-body text-body-sm text-light-on-primary-container">
+          Solo funciona con la app abierta y autorización del usuario.
+        </p>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    function syncBadge() {
+      const badge = document.getElementById("em-conn-badge");
+      const online = navigator.onLine;
+      badge.textContent = online ? "EN LÍNEA" : "SIN INTERNET";
+      badge.className = online
+        ? "px-2.5 py-1 rounded-full bg-success text-on-success font-label text-label-sm shrink-0"
+        : "px-2.5 py-1 rounded-full bg-light-error text-light-on-error font-label text-label-sm shrink-0";
+    }
+    window.addEventListener("online", syncBadge);
+    window.addEventListener("offline", syncBadge);
+    syncBadge();
+
+    function doVibrate() {
+      const msg = document.getElementById("em-signal-msg");
+      if ("vibrate" in navigator) {
+        navigator.vibrate([300, 150, 300]);
+        msg.textContent = "Vibración activada.";
+      } else {
+        msg.textContent = "Vibración no compatible en este dispositivo.";
+      }
+    }
+
+    let osc = null;
+    function toggleSound() {
+      const msg = document.getElementById("em-signal-msg");
+      const btn = document.getElementById("em-sound-btn");
+      if (osc) {
+        osc.stop();
+        osc = null;
+        btn.innerHTML = `<span class="material-symbols-outlined text-title-md" aria-hidden="true">volume_up</span><span>Señal sonora</span>`;
+        msg.textContent = "Señal sonora detenida.";
+        return;
+      }
+      try {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        const ctx = new Ctx();
+        osc = ctx.createOscillator();
+        osc.frequency.setValueAtTime(880, ctx.currentTime);
+        osc.connect(ctx.destination);
+        osc.start();
+        btn.innerHTML = `<span class="material-symbols-outlined text-title-md" aria-hidden="true">volume_off</span><span>Detener</span>`;
+        msg.textContent = "Señal sonora activa mientras la app esté abierta.";
+      } catch (e) {
+        msg.textContent = "Audio bloqueado por el navegador.";
+      }
+    }
+
+    function prepareSMS() {
+      const body = encodeURIComponent("EMERGENCIA HUAMANGA PREVIENE: Solicito apoyo ante lluvias/inundación.");
+      window.location.href = `sms:?body=${body}`;
+    }
+  </script>
+
+
+</body></html>

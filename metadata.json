@@ -1,0 +1,6 @@
+{
+  "name": "Huamanga Previene",
+  "description": "Plataforma inteligente de prevención de inundaciones, registro ciudadano georreferenciado, guía offline y modo emergencia para la provincia de Huamanga, Ayacucho.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

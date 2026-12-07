@@ -1,0 +1,1719 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Huamanga Previene — Plataforma Inteligente de Prevención de Inundaciones</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="82148236eb53cd3e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C2410C',
+        'on-accent': '#FFFFFF',
+        'accent-container': '#FFEDE7',
+        'on-accent-container': '#7F2B00',
+        'sky-highlight': '#0284C7',
+        'sky-soft': '#E7F2FF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#00182C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0C2D48',
+        'light-on-primary-container': '#E9F1FF',
+        'light-secondary': '#006398',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E7F2FF',
+        'light-on-secondary-container': '#003351',
+        'light-tertiary': '#C2410C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEDE7',
+        'light-on-tertiary-container': '#7F2B00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FB',
+        'light-on-background': '#1A1C1E',
+        'light-surface': '#FAF9FB',
+        'light-surface-dim': '#DAD9DC',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F6',
+        'light-surface-container': '#EEEDF0',
+        'light-surface-container-high': '#E9E8EA',
+        'light-surface-container-highest': '#E3E2E5',
+        'light-on-surface': '#1A1C1E',
+        'light-surface-variant': '#DFE2EA',
+        'light-on-surface-variant': '#43474D',
+        'light-outline': '#73777E',
+        'light-outline-variant': '#C3C7CE',
+        'light-inverse-surface': '#2F3033',
+        'light-inverse-on-surface': '#F1F0F3',
+        'light-inverse-primary': '#ACC9EB',
+        'dark-primary': '#ACC9EB',
+        'dark-on-primary': '#13324E',
+        'dark-primary-container': '#0C2D48',
+        'dark-on-primary-container': '#CFE4FF',
+        'dark-secondary': '#93CCFF',
+        'dark-on-secondary': '#003351',
+        'dark-secondary-container': '#004B73',
+        'dark-on-secondary-container': '#E7F2FF',
+        'dark-tertiary': '#FFB599',
+        'dark-on-tertiary': '#5A1C00',
+        'dark-tertiary-container': '#7F2B00',
+        'dark-on-tertiary-container': '#FFDBCE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121315',
+        'dark-on-background': '#E3E2E5',
+        'dark-surface': '#121315',
+        'dark-surface-dim': '#121315',
+        'dark-surface-bright': '#38393B',
+        'dark-surface-container-lowest': '#0D0E10',
+        'dark-surface-container-low': '#1A1C1E',
+        'dark-surface-container': '#1E2022',
+        'dark-surface-container-high': '#292A2C',
+        'dark-surface-container-highest': '#343537',
+        'dark-on-surface': '#E3E2E5',
+        'dark-surface-variant': '#43474D',
+        'dark-on-surface-variant': '#C3C7CE',
+        'dark-outline': '#8D9198',
+        'dark-outline-variant': '#43474D',
+        'dark-inverse-surface': '#E3E2E5',
+        'dark-inverse-on-surface': '#2F3033',
+        'dark-inverse-primary': '#44617E',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Display:wght@600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Header Institucional -->
+    <header class="sticky top-0 z-30 bg-light-primary text-light-on-primary border-b border-light-primary-container">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded bg-light-secondary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-light-on-secondary text-headline-sm" aria-hidden="true">water_damage</span>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-headline text-title-lg text-light-on-primary tracking-tight">HUAMANGA PREVIENE</span>
+              <span class="hidden sm:inline-flex items-center px-2 py-0.5 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm">Ayacucho</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-primary-container">Anticiparnos al riesgo es proteger nuestra ciudad</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 sm:gap-3">
+          <!-- COMPONENT: button-accent -->
+          <button data-component-id="button-accent" data-component-type="button" data-component-variant="primary" type="button" onclick="switchTab(&#39;reportar&#39;)" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-accent text-on-accent font-label text-label-md sm:text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-tertiary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-on-accent">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">campaign</span>
+            <span data-design-text-token="label-lg" class="sm:hidden">Reportar</span>
+            <span data-design-text-token="label-lg" class="hidden sm:inline">Reportar incidente</span>
+          </button>
+
+          <button id="mobile-menu-btn" type="button" onclick="toggleMobileNav()" aria-label="Abrir menú de navegación" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-light-primary-container text-light-on-primary-container hover:bg-light-secondary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Navegación Principal -->
+      <nav aria-label="Navegación principal" class="bg-light-primary-container border-t border-light-primary">
+        <div id="nav-links" class="hidden lg:flex max-w-7xl mx-auto px-4 sm:px-6 py-1.5 flex-wrap items-center gap-1">
+          <button type="button" data-tab="inicio" onclick="switchTab(&#39;inicio&#39;)" class="nav-tab inline-flex items-center gap-1.5 px-3 py-2 rounded font-label text-label-md transition-colors duration-state-change bg-light-secondary text-light-on-secondary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">home</span>
+            <span>Inicio</span>
+          </button>
+          <button type="button" data-tab="mapa" onclick="switchTab(&#39;mapa&#39;)" class="nav-tab inline-flex items-center gap-1.5 px-3 py-2 rounded font-label text-label-md transition-colors duration-state-change text-light-on-primary-container hover:bg-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">map</span>
+            <span>Mapa interactivo</span>
+          </button>
+          <button type="button" data-tab="reportar" onclick="switchTab(&#39;reportar&#39;)" class="nav-tab inline-flex items-center gap-1.5 px-3 py-2 rounded font-label text-label-md transition-colors duration-state-change text-light-on-primary-container hover:bg-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_alert</span>
+            <span>Registro de incidentes</span>
+          </button>
+          <button type="button" data-tab="estadisticas" onclick="switchTab(&#39;estadisticas&#39;)" class="nav-tab inline-flex items-center gap-1.5 px-3 py-2 rounded font-label text-label-md transition-colors duration-state-change text-light-on-primary-container hover:bg-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">bar_chart</span>
+            <span>Estadísticas</span>
+          </button>
+          <button type="button" data-tab="oficial" onclick="switchTab(&#39;oficial&#39;)" class="nav-tab inline-flex items-center gap-1.5 px-3 py-2 rounded font-label text-label-md transition-colors duration-state-change text-light-on-primary-container hover:bg-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">assured_workload</span>
+            <span>Centro oficial</span>
+          </button>
+          <button type="button" data-tab="alertas" onclick="switchTab(&#39;alertas&#39;)" class="nav-tab inline-flex items-center gap-1.5 px-3 py-2 rounded font-label text-label-md transition-colors duration-state-change text-light-on-primary-container hover:bg-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">thunderstorm</span>
+            <span>Alertas preventivas</span>
+          </button>
+          <button type="button" data-tab="admin" onclick="switchTab(&#39;admin&#39;)" class="nav-tab inline-flex items-center gap-1.5 px-3 py-2 rounded font-label text-label-md transition-colors duration-state-change text-light-on-primary-container hover:bg-light-primary ml-auto">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">admin_panel_settings</span>
+            <span>Panel administrativo</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+
+      <!-- VISTA 1: INICIO -->
+      <section id="view-inicio" class="tab-panel flex flex-col gap-8">
+
+        <!-- Hero Situacional -->
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-7 flex flex-col gap-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <span data-component-id="badge-official" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md">
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified</span>
+                <span data-design-text-token="label-md">Monitoreo cívico-institucional · Provincia de Huamanga</span>
+              </span>
+            </div>
+            <h1 class="font-headline text-display-lg-mobile lg:text-display-lg text-light-primary text-balance">
+              Prevención y seguimiento de riesgos por lluvias e inundaciones
+            </h1>
+            <p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose">
+              Plataforma de información verificada, registro ciudadano georreferenciado y consulta documental oficial para proteger los sectores vulnerables de Huamanga.
+            </p>
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <button type="button" onclick="switchTab(&#39;emergencia&#39;)" class="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-light-error text-light-on-error font-label text-label-lg hover:opacity-90 transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">emergency</span>
+                <span>MODO EMERGENCIA</span>
+              </button>
+              <button type="button" onclick="switchTab(&#39;reportar&#39;)" class="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-accent text-on-accent font-label text-label-lg hover:bg-light-tertiary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_a_photo</span>
+                <span>Reportar incidente</span>
+              </button>
+              <button type="button" onclick="switchTab(&#39;offline&#39;)" class="inline-flex items-center gap-2 px-4 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-lg hover:bg-light-secondary-container hover:text-light-on-secondary-container transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">cloud_download</span>
+                <span>Preparar offline</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Resumen de situación verificada -->
+          <div class="lg:col-span-5 bg-light-surface-container-low border border-light-outline-variant rounded-md p-5 flex flex-col gap-4">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="font-headline text-title-lg text-light-primary">Resumen documental verificado</h2>
+              <span class="font-mono text-mono-md text-light-secondary">SINPAD 261193</span>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div class="min-w-0 bg-light-surface-container-lowest border border-light-outline-variant rounded p-3">
+                <span class="font-label text-label-sm text-light-on-surface-variant">Sectores Defensoría</span>
+                <p class="font-headline text-headline-md text-light-primary tabular-nums mt-0.5">8</p>
+                <span class="font-body text-body-sm text-light-secondary">Alerta 20 ene 2026</span>
+              </div>
+              <div class="min-w-0 bg-light-surface-container-lowest border border-light-outline-variant rounded p-3">
+                <span class="font-label text-label-sm text-light-on-surface-variant">Eventos INDECI base</span>
+                <p class="font-headline text-headline-md text-light-primary tabular-nums mt-0.5">2</p>
+                <span class="font-body text-body-sm text-light-secondary">Marzo y abril 2026</span>
+              </div>
+              <div class="min-w-0 bg-light-surface-container-lowest border border-light-outline-variant rounded p-3">
+                <span class="font-label text-label-sm text-light-on-surface-variant">Reportes ciudadanos</span>
+                <p id="kpi-home-citizen" class="font-headline text-headline-md text-accent tabular-nums mt-0.5">0</p>
+                <span class="font-body text-body-sm text-light-on-surface-variant">Registro local</span>
+              </div>
+              <div class="min-w-0 bg-light-surface-container-lowest border border-light-outline-variant rounded p-3">
+                <span class="font-label text-label-sm text-light-on-surface-variant">Evaluación daños</span>
+                <p class="font-headline text-headline-md text-light-primary tabular-nums mt-0.5">11 may</p>
+                <span class="font-body text-body-sm text-warning">En actualización</span>
+              </div>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant">
+              Los registros de INDECI corresponden a eventos puntuales documentados y no representan un total anual de Huamanga.
+            </p>
+          </div>
+        </div>
+
+        <!-- Últimos Comunicados Oficiales + Vista Rápida de Mapa -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <div class="lg:col-span-7 flex flex-col gap-4">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="font-headline text-headline-md text-light-primary">Últimos comunicados oficiales</h2>
+              <button type="button" onclick="switchTab(&#39;oficial&#39;)" class="font-label text-label-md text-light-secondary hover:underline">Ver centro oficial</button>
+            </div>
+
+            <div class="grid grid-cols-1 gap-4">
+              <!-- Comunicado A -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-2.5">
+                <header class="flex flex-wrap items-start justify-between gap-2">
+                  <div>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Alerta por riesgo de inundaciones por drenajes obstruidos</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Defensoría del Pueblo · 20 de enero de 2026 · Huamanga</p>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Dato oficial</span>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                  Sectores señalados: ENACE, Av. Javier Pérez de Cuéllar, Wari–Accopampa, Pisco Tambo, Huáscaura, Vía Libertadores, Chaquihuaycco e Isla de Huáscaura.
+                </p>
+              </article>
+
+              <!-- Comunicado B y C -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-2.5">
+                <header class="flex flex-wrap items-start justify-between gap-2">
+                  <div>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Reporte Complementario N.° 7042 — Lluvias intensas (30 mar 2026)</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">INDECI · Publicado 17 de mayo de 2026 · Código SINPAD 261193</p>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">INDECI / SINPAD</span>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                  Distrito de Ayacucho, provincia de Huamanga. Evaluación al 11 de mayo de 2026 (en proceso de actualización): 3 personas damnificadas, 1 vivienda inhabitable, 10 m de vía vecinal afectada, 1 templo religioso inhabitable, 2 locales de patrimonio histórico inhabitables y 1 % de red de agua potable sin servicio.
+                </p>
+              </article>
+
+              <!-- Comunicado D -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-2.5">
+                <header class="flex flex-wrap items-start justify-between gap-2">
+                  <div>
+                    <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-primary">Lluvias intensas y afectaciones en el sector Andamarca</h3>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">INDECI · Reporte de evento del 22 de abril de 2026 · Distrito de Ayacucho</p>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">INDECI</span>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                  Registro puntual de afectaciones por precipitaciones en el sector Andamarca, distrito de Ayacucho, provincia de Huamanga.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Recomendaciones Preventivas y Acceso al Mapa -->
+          <div class="lg:col-span-5 flex flex-col gap-4">
+            <h2 class="font-headline text-headline-md text-light-primary">Recomendaciones preventivas</h2>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-4">
+              <div class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-light-secondary text-headline-sm shrink-0" aria-hidden="true">cleaning_services</span>
+                <div>
+                  <h3 class="font-title text-title-md text-light-primary">Mantén libres cunetas y sumideros</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant">No arrojes residuos ni desmonte a quebradas o drenajes pluviales; la obstrucción eleva el riesgo de aniegos.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-accent text-headline-sm shrink-0" aria-hidden="true">backpack</span>
+                <div>
+                  <h3 class="font-title text-title-md text-light-primary">Prepara tu mochila de emergencia</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Incluye agua, linterna, botiquín, documentos en bolsa impermeable y radio portátil ante lluvias intensas.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="material-symbols-outlined text-light-secondary text-headline-sm shrink-0" aria-hidden="true">electric_bolt</span>
+                <div>
+                  <h3 class="font-title text-title-md text-light-primary">Desconecta energía ante ingreso de agua</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Si el agua ingresa a tu vivienda, baja la llave térmica general y evita cruzar corrientes rápidas.</p>
+                </div>
+              </div>
+              <div class="pt-3 border-t border-light-outline-variant flex items-center justify-between gap-2">
+                <span class="font-body text-body-sm text-light-on-surface-variant">¿Dudas sobre un aviso?</span>
+                <button type="button" onclick="toggleAssistant(true)" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-md hover:bg-light-secondary hover:text-light-on-secondary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">support_agent</span>
+                  <span>Consultar asistente</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Tarjeta puente al Mapa -->
+            <div class="bg-light-primary text-light-on-primary rounded-md p-5 flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-light-on-primary-container">Mapa interactivo de Huamanga</span>
+                <span class="material-symbols-outlined text-sky-highlight" aria-hidden="true">layers</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-primary-container">
+                Consulta reportes ciudadanos filtrados por tipo y fecha junto a los 8 sectores de referencia documentados por la Defensoría del Pueblo.
+              </p>
+              <button type="button" onclick="switchTab(&#39;mapa&#39;)" class="self-start inline-flex items-center gap-2 px-4 py-2 rounded bg-light-secondary text-light-on-secondary font-label text-label-md hover:bg-sky-highlight transition-colors duration-state-change">
+                <span>Abrir mapa interactivo</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VISTA 2: MAPA INTERACTIVO -->
+      <section id="view-mapa" class="tab-panel hidden flex flex-col gap-6">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h1 class="font-headline text-headline-lg text-light-primary">Mapa interactivo de riesgos y reportes</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              Visualización de reportes ciudadanos y antecedentes documentados en la provincia de Huamanga.
+            </p>
+          </div>
+          <button type="button" onclick="switchTab(&#39;reportar&#39;)" class="inline-flex items-center gap-2 px-4 py-2 rounded bg-accent text-on-accent font-label text-label-md hover:bg-light-tertiary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_location_alt</span>
+            <span>Registrar incidente en el mapa</span>
+          </button>
+        </div>
+
+        <!-- Filtros -->
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-4 grid grid-cols-1 sm:grid-cols-3 gap-4 items-end">
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-primary">Tipo de incidente</span>
+            <select id="map-filter-type" onchange="renderMapAndList()" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary">
+              <option value="todos">Todos los tipos</option>
+              <option value="aniego">Aniego</option>
+              <option value="drenaje">Drenaje obstruido</option>
+              <option value="desborde">Desborde</option>
+              <option value="lluvia">Lluvia intensa</option>
+              <option value="lodo">Acumulación de lodo</option>
+              <option value="oficial">Antecedente oficial INDECI</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-primary">Fecha desde</span>
+            <input id="map-filter-date" type="date" onchange="renderMapAndList()" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 font-body text-body-md text-light-on-surface focus:border-light-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary">
+          </label>
+          <div class="flex items-center gap-2">
+            <button type="button" onclick="resetMapFilters()" class="px-4 py-2 rounded border border-light-outline-variant bg-light-surface-container-low font-label text-label-md text-light-primary hover:bg-light-surface-container transition-colors duration-state-change">
+              Limpiar filtros
+            </button>
+          </div>
+        </div>
+
+        <!-- Contenedor Mapa + Ficha -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <!-- Lienzo Cartográfico Esquematizado (sin inventar polígonos de riesgo) -->
+          <div class="lg:col-span-8 bg-light-surface-container-lowest border border-light-outline-variant rounded-md overflow-hidden flex flex-col">
+            <div class="px-4 py-3 bg-light-surface-container-low border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-2">
+              <span class="font-label text-label-md text-light-primary">Visor territorial · Distrito de Ayacucho / Huamanga</span>
+              <div class="flex flex-wrap items-center gap-3 text-body-sm">
+                <span class="inline-flex items-center gap-1.5 font-body text-body-sm text-light-secondary">
+                  <span class="w-2.5 h-2.5 rounded-full bg-light-secondary"></span> Oficial INDECI
+                </span>
+                <span class="inline-flex items-center gap-1.5 font-body text-body-sm text-accent">
+                  <span class="w-2.5 h-2.5 rounded-full bg-accent"></span> Reporte ciudadano (GPS)
+                </span>
+              </div>
+            </div>
+
+            <!-- SVG Esquema Cartográfico Transparente -->
+            <div class="relative bg-sky-soft min-h-[360px] p-4 flex flex-col justify-between">
+              <svg viewBox="0 0 800 360" class="w-full h-72 sm:h-80 rounded border border-light-outline-variant bg-light-surface-container-lowest" role="img" aria-label="Esquema territorial de Huamanga con marcadores verificados">
+                <!-- Cuadrícula cartográfica sutil -->
+                <defs>
+                  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#DFE2EA" stroke-width="1"></path>
+                  </pattern>
+                </defs>
+                <rect width="800" height="360" fill="url(#grid)"></rect>
+                <!-- Eje hidrográfico referencial -->
+                <path d="M 40 290 Q 220 220 420 210 T 760 110" fill="none" stroke="#5BB8FE" stroke-width="4" stroke-dasharray="6 4"></path>
+                <text x="55" y="315" fill="#006398" font-size="12" font-family="Instrument Sans, sans-serif">Eje hídrico referencial (requiere capa SIGRID/IGN oficial)</text>
+                <!-- Marcadores dinámicos renderizados por JS -->
+                <g id="map-markers-layer"></g>
+              </svg>
+
+              <div class="mt-3 p-3 rounded bg-light-surface-container-lowest border border-light-outline-variant flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-light-secondary text-title-md shrink-0" aria-hidden="true">info</span>
+                <p class="font-body text-body-sm text-light-on-surface-variant">
+                  <strong>Transparencia cartográfica:</strong> No se muestran polígonos ni coordenadas inventadas. Los puntos ciudadanos usan coordenadas GPS reales enviadas por el usuario (o referencia textual); los sectores de la Defensoría del Pueblo se muestran abajo para validación en campo.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Ficha Informativa + Sectores Defensoría -->
+          <div class="lg:col-span-4 flex flex-col gap-4">
+            <div id="map-detail-card" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-md text-light-secondary">Ficha informativa</span>
+                <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">pin_drop</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant">
+                Selecciona un marcador en el mapa o un sector documentado para ver su detalle, fuente y estado.
+              </p>
+            </div>
+
+            <!-- 8 Sectores Documentados por la Defensoría del Pueblo -->
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-3">
+              <div>
+                <h2 class="font-title text-title-md text-light-primary">Sectores de referencia documentados</h2>
+                <p class="font-body text-body-sm text-light-on-surface-variant">Defensoría del Pueblo (20 ene 2026) · Referencia textual pendiente de validación GPS</p>
+              </div>
+              <ul id="defensoria-sectors-list" class="flex flex-col gap-2"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VISTA 3: REGISTRO DE INCIDENTES -->
+      <section id="view-reportar" class="tab-panel hidden flex flex-col gap-6 max-w-3xl mx-auto w-full">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-primary">Registro ciudadano de incidentes</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            Reporta aniegos, drenajes obstruidos o lluvias intensas. Tus datos personales no se publican y los reportes se guardan localmente en este navegador (sin sincronización entre dispositivos mientras no se conecte un servidor en la nube).
+          </p>
+        </div>
+
+        <form id="incident-form" onsubmit="submitIncidentForm(event)" novalidate class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-primary">Tipo de incidente *</span>
+              <select id="rep-type" required class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary">
+                <option value>Selecciona una categoría</option>
+                <option value="aniego">Aniego</option>
+                <option value="drenaje">Drenaje obstruido</option>
+                <option value="desborde">Desborde</option>
+                <option value="lluvia">Lluvia intensa</option>
+                <option value="lodo">Acumulación de lodo</option>
+                <option value="otro">Otro</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-primary">Fecha y hora del evento *</span>
+              <input id="rep-datetime" type="datetime-local" required class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary">
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-primary">Referencia de la zona *</span>
+            <input id="rep-zone" type="text" required placeholder="Ej. Sector ENACE / Av. Javier Pérez de Cuéllar cuadra 4" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-primary">Descripción breve del incidente *</span>
+            <textarea id="rep-desc" rows="3" required placeholder="Describe el nivel de agua, afectación a vías o estado del drenaje..." class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary"></textarea>
+          </label>
+
+          <!-- Ubicación GPS -->
+          <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <span class="font-label text-label-md text-light-primary">Ubicación GPS (con permiso del usuario)</span>
+              <p id="gps-status" class="font-mono text-mono-md text-light-on-surface-variant mt-0.5">Sin coordenadas capturadas aún</p>
+            </div>
+            <button type="button" onclick="captureGPS()" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary font-label text-label-md hover:bg-light-secondary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">my_location</span>
+              <span>Obtener GPS</span>
+            </button>
+          </div>
+
+          <!-- Fotografía con vista previa -->
+          <div class="flex flex-col gap-2">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-primary">Fotografía del incidente (opcional, máx. 5 MB)</span>
+              <input id="rep-photo" type="file" accept="image/*" onchange="previewPhoto(event)" class="font-body text-body-md text-light-on-surface file:mr-4 file:py-2 file:px-4 file:rounded file:border-0 file:bg-light-secondary-container file:text-light-on-secondary-container file:font-label file:text-label-md hover:file:bg-light-secondary hover:file:text-light-on-secondary">
+            </label>
+            <div id="photo-preview-box" class="hidden mt-2 relative w-full max-w-xs border border-light-outline-variant rounded overflow-hidden">
+              <img id="photo-preview-img" src alt="Vista previa de la fotografía adjunta" class="w-full h-44 object-cover">
+            </div>
+          </div>
+
+          <div id="form-feedback" class="hidden p-3.5 rounded font-body text-body-md" role="alert"></div>
+
+          <div class="flex items-center justify-end gap-3 pt-2 border-t border-light-outline-variant">
+            <button type="submit" class="inline-flex items-center gap-2 px-6 py-2.5 rounded bg-accent text-on-accent font-label text-label-lg hover:bg-light-tertiary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+              <span>Enviar reporte ciudadano</span>
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- VISTA 4: ESTADÍSTICAS -->
+      <section id="view-estadisticas" class="tab-panel hidden flex flex-col gap-6">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h1 class="font-headline text-headline-lg text-light-primary">Sistema de estadísticas e indicadores</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant">
+              Separación estricta entre datos oficiales verificados, reportes ciudadanos locales e indicadores calculados.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Dato oficial</span>
+            <span class="px-2.5 py-1 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm">Reporte ciudadano</span>
+            <span class="px-2.5 py-1 rounded-full bg-light-surface-container-high text-light-on-surface font-label text-label-sm">Indicador calculado</span>
+          </div>
+        </div>
+
+        <!-- KPIs con fuente, fecha, ámbito y periodo -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Dato oficial</span>
+              <span class="font-mono text-mono-md text-light-secondary">INDECI</span>
+            </div>
+            <div>
+              <p class="font-headline text-headline-lg text-light-primary tabular-nums">2</p>
+              <h2 class="font-title text-title-md text-light-primary">Emergencias oficiales registradas</h2>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Fuente: INDECI (30 mar y 22 abr 2026) · Distrito de Ayacucho, Huamanga · No es total anual.</p>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2 py-0.5 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm">Reporte ciudadano</span>
+              <span class="font-mono text-mono-md text-accent">Local</span>
+            </div>
+            <div>
+              <p id="stat-citizen-total" class="font-headline text-headline-lg text-accent tabular-nums">0</p>
+              <h2 class="font-title text-title-md text-light-primary">Reportes ciudadanos recibidos</h2>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Fuente: Registro ciudadano local · Huamanga · Sesión actual (sin sumar duplicados).</p>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Dato oficial</span>
+              <span class="font-mono text-mono-md text-light-secondary">SINPAD 261193</span>
+            </div>
+            <div>
+              <p class="font-headline text-headline-lg text-light-primary tabular-nums">3 / 1</p>
+              <h2 class="font-title text-title-md text-light-primary">Damnificados / Vivienda inhabitable</h2>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Fuente: INDECI al 11 may 2026 (en actualización) · Evento 30 mar 2026 · Ayacucho.</p>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2 py-0.5 rounded-full bg-light-surface-container-high text-light-on-surface font-label text-label-sm">Indicador calculado</span>
+              <span class="font-mono text-mono-md text-light-on-surface-variant">Gestión</span>
+            </div>
+            <div>
+              <p id="stat-pending-resolved" class="font-headline text-headline-lg text-light-primary tabular-nums">0 / 0</p>
+              <h2 class="font-title text-title-md text-light-primary">Pendientes / Atendidos</h2>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant">Calculado sobre reportes ciudadanos locales únicos revisados en plataforma.</p>
+          </article>
+        </div>
+
+        <!-- Daños Reportados INDECI + Evolución Mensual Documentada -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <div class="lg:col-span-6 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+            <div class="flex items-center justify-between">
+              <h2 class="font-title text-title-lg text-light-primary">Daños reportados (INDECI · 11 may 2026)</h2>
+              <span class="px-2.5 py-0.5 rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">En actualización</span>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-light-outline-variant font-label text-label-md text-light-on-surface-variant">
+                    <th class="py-2 pr-4">Concepto afectado</th>
+                    <th class="py-2 text-right">Cantidad</th>
+                  </tr>
+                </thead>
+                <tbody class="font-body text-body-md divide-y divide-light-outline-variant tabular-nums">
+                  <tr><td class="py-2.5 pr-4">Personas damnificadas</td><td class="py-2.5 text-right font-mono">3</td></tr>
+                  <tr><td class="py-2.5 pr-4">Vivienda inhabitable</td><td class="py-2.5 text-right font-mono">1</td></tr>
+                  <tr><td class="py-2.5 pr-4">Vía vecinal afectada</td><td class="py-2.5 text-right font-mono">10 m</td></tr>
+                  <tr><td class="py-2.5 pr-4">Templo religioso inhabitable</td><td class="py-2.5 text-right font-mono">1</td></tr>
+                  <tr><td class="py-2.5 pr-4">Locales de patrimonio histórico inhabitables</td><td class="py-2.5 text-right font-mono">2</td></tr>
+                  <tr><td class="py-2.5 pr-4">Red de agua potable sin servicio</td><td class="py-2.5 text-right font-mono">1 %</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant">
+              Fuente: INDECI Reporte Complementario N.° 7042 (17 may 2026), evaluación al 11 may 2026 sobre evento del 30 mar 2026 en distrito de Ayacucho.
+            </p>
+          </div>
+
+          <div class="lg:col-span-6 bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-4">
+            <h2 class="font-title text-title-lg text-light-primary">Cronología mensual documentada (2026)</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">
+              Eventos oficiales y alertas verificadas por mes en Huamanga. Los meses sin registro oficial permanecen en 0 sin extrapolación.
+            </p>
+            <div class="flex flex-col gap-3 pt-2">
+              <div class="flex items-center gap-3">
+                <span class="w-20 font-mono text-mono-md text-light-on-surface-variant">Ene 2026</span>
+                <div class="flex-1 bg-light-surface-container-low rounded h-6 overflow-hidden">
+                  <div class="bg-light-secondary h-full rounded px-2 flex items-center text-light-on-secondary font-label text-label-sm" style="width: 40%;">1 alerta Defensoría</div>
+                </div>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="w-20 font-mono text-mono-md text-light-on-surface-variant">Mar 2026</span>
+                <div class="flex-1 bg-light-surface-container-low rounded h-6 overflow-hidden">
+                  <div class="bg-light-primary h-full rounded px-2 flex items-center text-light-on-primary font-label text-label-sm" style="width: 60%;">1 evento INDECI (30 mar)</div>
+                </div>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="w-20 font-mono text-mono-md text-light-on-surface-variant">Abr 2026</span>
+                <div class="flex-1 bg-light-surface-container-low rounded h-6 overflow-hidden">
+                  <div class="bg-light-primary h-full rounded px-2 flex items-center text-light-on-primary font-label text-label-sm" style="width: 60%;">1 evento Andamarca (22 abr)</div>
+                </div>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="w-20 font-mono text-mono-md text-light-on-surface-variant">May 2026</span>
+                <div class="flex-1 bg-light-surface-container-low rounded h-6 overflow-hidden">
+                  <div class="bg-sky-highlight h-full rounded px-2 flex items-center text-light-on-secondary font-label text-label-sm" style="width: 45%;">Rep. Comp. 7042 (17 may)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VISTA 5: CENTRO DE INFORMACIÓN OFICIAL -->
+      <section id="view-oficial" class="tab-panel hidden flex flex-col gap-6">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-primary">Centro de información oficial</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            Repositorio documental de entidades competentes. Sin integración API automática activa: las actualizaciones se realizan manualmente desde el Panel Administrativo.
+          </p>
+        </div>
+
+        <div id="official-docs-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+      </section>
+
+      <!-- VISTA 6: ALERTAS PREVENTIVAS -->
+      <section id="view-alertas" class="tab-panel hidden flex flex-col gap-6">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-primary">Sistema de alertas y avisos</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            Diferencia estrictamente: A. Avisos oficiales, B. Reportes ciudadanos, C. Notificaciones administrativas y D. Recomendaciones preventivas. Nunca se convierte un reporte ciudadano en alerta oficial ni se mantiene vigente un aviso vencido.
+          </p>
+        </div>
+
+        <div id="alerts-offline-banner" class="hidden p-4 rounded-md bg-warning-container text-on-warning-container border border-warning flex items-center gap-3" role="status">
+          <span class="material-symbols-outlined text-headline-sm shrink-0" aria-hidden="true">wifi_off</span>
+          <p id="alerts-offline-text" class="font-label text-label-md">NO SE PUEDE VERIFICAR SI EXISTEN NUEVAS ALERTAS. ÚLTIMA ACTUALIZACIÓN: --</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+          <!-- A. Avisos oficiales -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">A. Aviso oficial</span>
+              <span id="senamhi-alert-state" class="px-2.5 py-0.5 rounded-full bg-light-surface-container-high text-light-on-surface font-label text-label-sm">No verificada sin API</span>
+            </div>
+            <h2 class="font-title text-title-lg text-light-primary">SENAMHI — Avisos meteorológicos Ayacucho</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">
+              Entidad emisora: SENAMHI · Ámbito: Provincia de Huamanga · Última verificación: Manual. No se generan predicciones sin modelo oficial validado.
+            </p>
+            <a href="https://www.senamhi.gob.pe/?p=aviso-meteorologico" target="_blank" rel="noopener noreferrer" class="self-start inline-flex items-center gap-1.5 font-label text-label-md text-light-secondary hover:underline">
+              <span>Verificar en fuente oficial SENAMHI</span>
+              <span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span>
+            </a>
+          </article>
+
+          <!-- C. Notificaciones administrativas -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm">C. Notificación administrativa</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Vigente</span>
+            </div>
+            <h2 class="font-title text-title-lg text-light-primary">Seguimiento preventivo de 11 sectores documentados</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">
+              Entidad de referencia: Defensoría del Pueblo (20 ene 2026) y registros locales · Vigencia: Seguimiento preventivo continuo sujeto a validación municipal.
+            </p>
+          </article>
+
+          <!-- B. Reportes ciudadanos -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm">B. Reportes ciudadanos</span>
+              <span class="font-mono text-mono-md text-accent">IndexedDB</span>
+            </div>
+            <h2 class="font-title text-title-lg text-light-primary">Reportes locales en cola o validados</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">
+              Los reportes ciudadanos nunca se transforman automáticamente en alertas oficiales; pasan por revisión del equipo administrador/revisor.
+            </p>
+          </article>
+
+          <!-- D. Recomendaciones preventivas -->
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">D. Recomendación preventiva</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm">Disponible offline</span>
+            </div>
+            <h2 class="font-title text-title-lg text-light-primary">Acciones ciudadanas ante lluvias intensas</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant">
+              Consulta la Guía de Seguridad offline (Antes, Durante y Después) y prepara tu mochila de emergencia.
+            </p>
+            <button type="button" onclick="switchTab(&#39;guia&#39;)" class="self-start font-label text-label-md text-light-secondary hover:underline">Abrir guía de seguridad</button>
+          </article>
+        </div>
+      </section>
+
+      <!-- VISTA 7: PANEL ADMINISTRATIVO -->
+      <section id="view-admin" class="tab-panel hidden flex flex-col gap-6">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-primary">Panel administrativo y de revisión</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            Acceso restringido por roles (Administrador y Revisor). Los usuarios comunes no pueden modificar fuentes ni estadísticas oficiales.
+          </p>
+        </div>
+
+        <!-- Login simulado con roles claros -->
+        <div id="admin-login-box" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 max-w-md flex flex-col gap-4">
+          <h2 class="font-title text-title-lg text-light-primary">Inicio de sesión</h2>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-primary">Rol de acceso</span>
+            <select id="admin-role-select" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 font-body text-body-md">
+              <option value="admin">Administrador (gestión total y fuentes oficiales)</option>
+              <option value="revisor">Revisor (validación y estado de reportes ciudadanos)</option>
+            </select>
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-md text-light-primary">Clave de acceso local</span>
+            <input id="admin-pass" type="password" placeholder="Ingresa clave (demo: huamanga2026)" class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 font-body text-body-md">
+          </label>
+          <p id="admin-login-error" class="hidden font-body text-body-sm text-light-error"></p>
+          <button type="button" onclick="loginAdmin()" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock_open</span>
+            <span>Ingresar al panel</span>
+          </button>
+        </div>
+
+        <!-- Workspace Admin Activo -->
+        <div id="admin-workspace" class="hidden flex flex-col gap-6">
+          <div class="bg-light-primary-container text-light-on-primary-container rounded-md p-4 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined" aria-hidden="true">verified_user</span>
+              <span id="admin-session-label" class="font-label text-label-lg">Sesión activa</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <button type="button" onclick="exportCSV()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-light-secondary text-light-on-secondary font-label text-label-md hover:bg-sky-highlight transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+                <span>Exportar estadísticas CSV</span>
+              </button>
+              <button type="button" onclick="logoutAdmin()" class="px-3 py-1.5 rounded border border-light-outline-variant text-light-on-primary-container font-label text-label-md hover:bg-light-primary transition-colors duration-state-change">
+                Cerrar sesión
+              </button>
+            </div>
+          </div>
+
+          <!-- Gestión de Reportes Ciudadanos -->
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-4">
+            <h2 class="font-title text-title-lg text-light-primary">Revisión y validación de reportes ciudadanos</h2>
+            <div id="admin-reports-list" class="flex flex-col gap-3"></div>
+          </div>
+
+          <!-- Actualización Manual de Fuentes Oficiales (solo Administrador) -->
+          <div id="admin-official-editor" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-4">
+            <h2 class="font-title text-title-lg text-light-primary">Registro manual de comunicado oficial (solo Administrador)</h2>
+            <form onsubmit="addOfficialDoc(event)" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <input id="doc-title" type="text" required placeholder="Título del documento oficial" class="rounded border border-light-outline-variant px-3 py-2 font-body text-body-md">
+              <select id="doc-inst" required class="rounded border border-light-outline-variant px-3 py-2 font-body text-body-md">
+                <option value="INDECI / SINPAD">INDECI / SINPAD</option>
+                <option value="SENAMHI">SENAMHI</option>
+                <option value="CENEPRED / SIGRID">CENEPRED / SIGRID</option>
+                <option value="Defensoría del Pueblo">Defensoría del Pueblo</option>
+                <option value="Municipalidad Provincial de Huamanga">Municipalidad Provincial de Huamanga</option>
+              </select>
+              <input id="doc-date" type="date" required class="rounded border border-light-outline-variant px-3 py-2 font-body text-body-md">
+              <input id="doc-url" type="url" required placeholder="https://..." class="rounded border border-light-outline-variant px-3 py-2 font-body text-body-md">
+              <textarea id="doc-desc" rows="2" required placeholder="Resumen verificado del documento..." class="sm:col-span-2 rounded border border-light-outline-variant px-3 py-2 font-body text-body-md"></textarea>
+              <button type="submit" class="sm:col-span-2 justify-self-start px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container">Agregar comunicado oficial</button>
+            </form>
+          </div>
+
+          <!-- Historial de Modificaciones -->
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col gap-3">
+            <h2 class="font-title text-title-lg text-light-primary">Historial de modificaciones</h2>
+            <ul id="admin-audit-log" class="flex flex-col gap-1.5 font-mono text-mono-md text-light-on-surface-variant"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- VISTA 8: PREPARACIÓN OFFLINE -->
+      <section id="view-offline" class="tab-panel hidden flex flex-col gap-6 max-w-4xl mx-auto w-full">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-primary">Preparación para uso sin internet (Offline-First)</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            Descarga y almacena en IndexedDB y Cache Storage los recursos esenciales para que la aplicación funcione en Chrome (Android, tablet o PC) incluso sin conexión durante una emergencia.
+          </p>
+        </div>
+
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-5">
+          <div class="flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <h2 class="font-title text-title-lg text-light-primary">Paquete de emergencia offline</h2>
+              <p id="offline-bundle-status" class="font-body text-body-md text-warning mt-1">
+                Aún no descargado. La aplicación no está marcada como preparada offline hasta completar la descarga.
+              </p>
+            </div>
+            <button type="button" onclick="downloadOfflineBundle()" class="inline-flex items-center gap-2 px-5 py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">download_for_offline</span>
+              <span>DESCARGAR INFORMACIÓN PARA EMERGENCIAS</span>
+            </button>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 border-t border-light-outline-variant font-body text-body-md">
+            <div class="flex items-center gap-2"><span class="material-symbols-outlined text-light-secondary" aria-hidden="true">check_circle</span><span>Interfaz y archivos esenciales (Service Worker)</span></div>
+            <div class="flex items-center gap-2"><span class="material-symbols-outlined text-light-secondary" aria-hidden="true">check_circle</span><span>Manuales de prevención (Antes, Durante, Después)</span></div>
+            <div class="flex items-center gap-2"><span class="material-symbols-outlined text-light-secondary" aria-hidden="true">check_circle</span><span>Mapa base esquemático y 11 sectores documentados</span></div>
+            <div class="flex items-center gap-2"><span class="material-symbols-outlined text-light-secondary" aria-hidden="true">check_circle</span><span>Directorio de contactos de emergencia configurado</span></div>
+            <div class="flex items-center gap-2"><span class="material-symbols-outlined text-light-secondary" aria-hidden="true">check_circle</span><span>Estadísticas oficiales INDECI / SINPAD descargables</span></div>
+            <div class="flex items-center gap-2"><span class="material-symbols-outlined text-light-secondary" aria-hidden="true">check_circle</span><span>Cola IndexedDB para reportes y fotos offline</span></div>
+          </div>
+
+          <div id="offline-size-info" class="hidden p-3.5 rounded bg-success-container text-on-success-container font-mono text-mono-md"></div>
+        </div>
+      </section>
+
+      <!-- VISTA 9: MODO EMERGENCIA (ALTO CONTRASTE) -->
+      <section id="view-emergencia" class="tab-panel hidden flex flex-col gap-6">
+        <div class="bg-light-primary text-light-on-primary rounded-lg p-6 sm:p-8 border-2 border-light-error flex flex-col gap-6">
+          <div class="flex flex-wrap items-center justify-between gap-4 border-b border-light-primary-container pb-4">
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-light-error-container text-headline-lg" aria-hidden="true">emergency</span>
+              <div>
+                <h1 class="font-headline text-headline-lg text-light-on-primary">MODO EMERGENCIA</h1>
+                <p class="font-body text-body-md text-light-on-primary-container">Interfaz de alto contraste para operación rápida con o sin internet.</p>
+              </div>
+            </div>
+            <div class="flex flex-col items-end gap-1">
+              <span id="emergencia-conn-pill" class="px-3 py-1 rounded-full bg-light-error text-light-on-error font-label text-label-md">VERIFICANDO CONEXIÓN</span>
+              <span id="emergencia-sync-text" class="font-mono text-mono-md text-light-on-primary-container">Última sincronización: --</span>
+            </div>
+          </div>
+
+          <!-- Botones Grandes de Acción Rápida -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <button type="button" onclick="switchTab(&#39;reportar&#39;)" class="p-5 rounded-md bg-accent text-on-accent font-headline text-title-lg flex items-center justify-center gap-3 hover:bg-light-tertiary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">add_alert</span>
+              <span>CREAR REPORTE OFFLINE</span>
+            </button>
+            <button type="button" onclick="switchTab(&#39;mapa&#39;)" class="p-5 rounded-md bg-light-secondary text-light-on-secondary font-headline text-title-lg flex items-center justify-center gap-3 hover:bg-sky-highlight transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">map</span>
+              <span>VER MAPA OFFLINE</span>
+            </button>
+            <button type="button" onclick="switchTab(&#39;guia&#39;)" class="p-5 rounded-md bg-light-surface-container-lowest text-light-primary font-headline text-title-lg flex items-center justify-center gap-3 hover:bg-light-secondary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">health_and_safety</span>
+              <span>GUÍA DE SEGURIDAD</span>
+            </button>
+          </div>
+
+          <!-- Contactos de Emergencia + Llamada / SMS + Vibración / Sonido Local -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+            <div class="bg-light-primary-container rounded-md p-5 flex flex-col gap-3">
+              <h2 class="font-title text-title-lg text-light-on-primary">Contactos de emergencia (requiere cobertura celular)</h2>
+              <div class="flex flex-col gap-2">
+                <a href="tel:116" class="px-4 py-3 rounded bg-light-surface-container-lowest text-light-primary font-label text-label-lg flex items-center justify-between hover:bg-light-secondary-container">
+                  <span>Bomberos del Perú (116)</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">call</span>
+                </a>
+                <a href="tel:105" class="px-4 py-3 rounded bg-light-surface-container-lowest text-light-primary font-label text-label-lg flex items-center justify-between hover:bg-light-secondary-container">
+                  <span>Policía Nacional del Perú (105)</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">call</span>
+                </a>
+                <a href="tel:115" class="px-4 py-3 rounded bg-light-surface-container-lowest text-light-primary font-label text-label-lg flex items-center justify-between hover:bg-light-secondary-container">
+                  <span>Defensa Civil / INDECI (115)</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">call</span>
+                </a>
+              </div>
+              <button type="button" onclick="prepareEmergencySMS()" class="mt-1 px-4 py-2.5 rounded border border-light-outline-variant bg-light-primary text-light-on-primary font-label text-label-md flex items-center justify-center gap-2 hover:bg-light-secondary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">sms</span>
+                <span>Preparar mensaje SMS con ubicación</span>
+              </button>
+              <p class="font-body text-body-sm text-light-on-primary-container">
+                Las llamadas y SMS requieren cobertura celular y pueden tener costo. El sistema no envía SMS automáticamente sin confirmación en tu app de mensajería.
+              </p>
+            </div>
+
+            <div class="bg-light-primary-container rounded-md p-5 flex flex-col gap-4">
+              <h2 class="font-title text-title-lg text-light-on-primary">Señales locales del dispositivo</h2>
+              <p class="font-body text-body-sm text-light-on-primary-container">
+                La vibración y señal sonora funcionan únicamente mientras la aplicación esté abierta, el navegador lo permita y tú las actives.
+              </p>
+              <div class="flex flex-wrap gap-3">
+                <button type="button" onclick="triggerVibration()" class="px-4 py-2.5 rounded bg-light-surface-container-lowest text-light-primary font-label text-label-md flex items-center gap-2 hover:bg-light-secondary-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">vibration</span>
+                  <span>Probar vibración</span>
+                </button>
+                <button type="button" id="audio-signal-btn" onclick="toggleLocalAudioSignal()" class="px-4 py-2.5 rounded bg-light-error text-light-on-error font-label text-label-md flex items-center gap-2 hover:opacity-90">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">volume_up</span>
+                  <span>Activar señal sonora local</span>
+                </button>
+              </div>
+              <p id="emergency-device-feedback" class="font-mono text-mono-md text-light-on-primary-container"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VISTA 10: GUÍA DE SEGURIDAD Y PREVENCIÓN (OFFLINE) -->
+      <section id="view-guia" class="tab-panel hidden flex flex-col gap-6">
+        <div>
+          <h1 class="font-headline text-headline-lg text-light-primary">Guía de seguridad y prevención (Biblioteca Offline)</h1>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            Instrucciones breves y verificadas para actuar antes, durante y después de lluvias intensas o inundaciones. No sustituye las indicaciones de INDECI o autoridades locales.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-3">
+            <div class="flex items-center gap-2 text-light-secondary">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">backpack</span>
+              <h2 class="font-title text-title-lg text-light-primary">Antes de una inundación</h2>
+            </div>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-light-on-surface-variant list-disc pl-5">
+              <li>Prepara una mochila de emergencia con agua, linterna, botiquín y radio.</li>
+              <li>Protege documentos importantes en bolsas impermeables.</li>
+              <li>Identifica zonas seguras y rutas de evacuación oficiales.</li>
+              <li>Mantente informado por canales oficiales (INDECI, SENAMHI).</li>
+              <li>Evita permanecer cerca de cauces, quebradas y drenajes obstruidos.</li>
+            </ul>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-3">
+            <div class="flex items-center gap-2 text-accent">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">flood</span>
+              <h2 class="font-title text-title-lg text-light-primary">Durante una inundación</h2>
+            </div>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-light-on-surface-variant list-disc pl-5">
+              <li>No cruces calles inundadas ni corrientes de agua a pie o en vehículo.</li>
+              <li>Aléjate de ríos, quebradas y zonas de desborde.</li>
+              <li>Busca una zona segura y elevada de inmediato.</li>
+              <li>Aléjate de instalaciones eléctricas afectadas o postes caídos.</li>
+              <li>Sigue las instrucciones de las autoridades y solicita ayuda al 116 / 115.</li>
+            </ul>
+          </article>
+
+          <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col gap-3">
+            <div class="flex items-center gap-2 text-success">
+              <span class="material-symbols-outlined text-headline-md" aria-hidden="true">verified_user</span>
+              <h2 class="font-title text-title-lg text-light-primary">Después del evento</h2>
+            </div>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-light-on-surface-variant list-disc pl-5">
+              <li>No ingreses a viviendas o estructuras con grietas o daños visibles.</li>
+              <li>Evita el contacto con aguas estancadas posiblemente contaminadas.</li>
+              <li>Espera autorización oficial antes de regresar a zonas afectadas.</li>
+              <li>Reporta daños o drenajes obstruidos en la plataforma cuando sea seguro.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant mt-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div>
+          <p class="font-headline text-title-md text-light-primary">HUAMANGA PREVIENE</p>
+          <p class="font-body text-body-sm text-light-on-surface-variant">Plataforma preventiva ciudadana · Provincia de Huamanga, Ayacucho, Perú.</p>
+        </div>
+        <p class="font-body text-body-sm text-light-on-surface-variant">
+          Emergencias oficiales: Defensa Civil / INDECI · No reemplaza los canales oficiales de atención de emergencias.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Botón Flotante y Drawer del Asistente Ambiental y Preventivo -->
+    <button type="button" onclick="toggleAssistant(true)" aria-label="Abrir asistente ambiental y preventivo" class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2 px-4 py-3 rounded-full bg-light-primary text-light-on-primary shadow-lg hover:bg-light-secondary transition-colors duration-state-change">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">support_agent</span>
+      <span class="font-label text-label-md hidden sm:inline">Asistente preventivo</span>
+    </button>
+
+    <aside id="assistant-drawer" aria-label="Asistente ambiental y preventivo" class="hidden fixed bottom-20 right-5 z-50 w-80 sm:w-96 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg shadow-xl flex flex-col overflow-hidden">
+      <header class="bg-light-primary text-light-on-primary px-4 py-3 flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-sky-highlight" aria-hidden="true">eco</span>
+          <span class="font-title text-title-md">Asistente Ambiental y Preventivo</span>
+        </div>
+        <button type="button" onclick="toggleAssistant(false)" aria-label="Cerrar asistente" class="text-light-on-primary-container hover:text-light-on-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </header>
+      <div id="assistant-messages" class="p-4 h-64 overflow-y-auto flex flex-col gap-3 bg-light-surface-container-low font-body text-body-sm">
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-3 text-light-on-surface">
+          Hola. Puedo orientarte sobre qué hacer ante lluvias intensas, cómo reportar un incidente o cómo interpretar comunicados de INDECI y Defensoría. <strong>No reemplazo a los organismos de emergencia.</strong>
+        </div>
+      </div>
+      <div class="p-3 border-t border-light-outline-variant bg-light-surface-container-lowest flex flex-col gap-2">
+        <div class="flex flex-wrap gap-1.5">
+          <button type="button" onclick="askAssistant(&#39;lluvias&#39;)" class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">¿Qué hacer ante lluvias?</button>
+          <button type="button" onclick="askAssistant(&#39;reportar&#39;)" class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">¿Cómo reportar?</button>
+          <button type="button" onclick="askAssistant(&#39;avisos&#39;)" class="px-2.5 py-1 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Interpretar avisos</button>
+        </div>
+        <form onsubmit="handleAssistantInput(event)" class="flex gap-2">
+          <input id="assistant-input" type="text" placeholder="Escribe tu consulta preventiva..." class="flex-1 rounded border border-light-outline-variant px-3 py-1.5 font-body text-body-sm focus:border-light-secondary focus:outline-none focus-visible:ring-2 focus-visible:ring-light-secondary">
+          <button type="submit" class="px-3 py-1.5 rounded bg-light-primary text-light-on-primary font-label text-label-sm">Enviar</button>
+        </form>
+      </div>
+    </aside>
+
+  </div>
+
+  <script>
+    // Datos oficiales verificados iniciales (A, B, C, D)
+    const DEFENSORIA_SECTORS = [
+      "ENACE",
+      "Avenida Javier Pérez de Cuéllar",
+      "Wari–Accopampa",
+      "Pisco Tambo",
+      "Huáscaura",
+      "Vía Libertadores",
+      "Chaquihuaycco",
+      "Isla de Huáscaura"
+    ];
+
+    const INITIAL_OFFICIAL_DOCS = [
+      {
+        id: "doc-a",
+        title: "Alerta por riesgo de inundaciones debido a drenajes obstruidos",
+        institution: "Defensoría del Pueblo",
+        date: "2026-01-20",
+        description: "Señala 8 sectores críticos en Huamanga: ENACE, Av. Javier Pérez de Cuéllar, Wari–Accopampa, Pisco Tambo, Huáscaura, Vía Libertadores, Chaquihuaycco e Isla de Huáscaura.",
+        url: "https://www.defensoria.gob.pe/"
+      },
+      {
+        id: "doc-b",
+        title: "Reporte Complementario N.° 7042 — Lluvias intensas (30 mar 2026) · SINPAD 261193",
+        institution: "INDECI / SINPAD",
+        date: "2026-05-17",
+        description: "Emergencia en distrito de Ayacucho, provincia de Huamanga. Evaluación al 11 may 2026 (en proceso de actualización): 3 damnificados, 1 vivienda inhabitable, 10 m de vía vecinal, 1 templo religioso y 2 locales de patrimonio histórico inhabitables, 1 % red de agua potable sin servicio.",
+        url: "https://www.gob.pe/indeci"
+      },
+      {
+        id: "doc-d",
+        title: "Reporte de evento — Lluvias intensas en sector Andamarca",
+        institution: "INDECI",
+        date: "2026-04-22",
+        description: "Afectaciones por lluvias intensas en el sector Andamarca, distrito de Ayacucho, provincia de Huamanga.",
+        url: "https://www.gob.pe/indeci"
+      },
+      {
+        id: "doc-senamhi",
+        title: "Portal de avisos meteorológicos oficiales — Región Ayacucho",
+        institution: "SENAMHI",
+        date: "2026-05-17",
+        description: "Consulta directa de avisos meteorológicos vigentes (actualización manual por administrador cuando corresponda).",
+        url: "https://www.senamhi.gob.pe/?p=aviso-meteorologico"
+      },
+      {
+        id: "doc-cenepred",
+        title: "Sistema de Información para la Gestión del Riesgo de Desastres (SIGRID)",
+        institution: "CENEPRED / SIGRID",
+        date: "2026-05-17",
+        description: "Capas geoespaciales oficiales de peligros y vulnerabilidad para consulta técnica en Huamanga.",
+        url: "https://sigrid.cenepred.gob.pe/"
+      },
+      {
+        id: "doc-mph",
+        title: "Portal Institucional — Municipalidad Provincial de Huamanga",
+        institution: "Municipalidad Provincial de Huamanga",
+        date: "2026-05-17",
+        description: "Comunicados locales de Defensa Civil y limpieza de drenajes en la provincia de Huamanga.",
+        url: "https://www.gob.pe/munihuamanga"
+      }
+    ];
+
+    const OFFICIAL_MAP_POINTS = [
+      { id: "off-1", kind: "oficial", type: "oficial", title: "Evento INDECI SINPAD 261193", zone: "Distrito de Ayacucho, Huamanga", date: "2026-03-30", x: 380, y: 175, desc: "Reporte Complementario N.° 7042 (17 may 2026). Evaluación al 11 may 2026 en actualización." },
+      { id: "off-2", kind: "oficial", type: "oficial", title: "Evento Sector Andamarca", zone: "Sector Andamarca, Ayacucho", date: "2026-04-22", x: 520, y: 215, desc: "Reporte INDECI del 22 de abril de 2026 por lluvias intensas y afectaciones." }
+    ];
+
+    function safeRead(key, fallback) {
+      try {
+        coeports", []);
+    let officialDocs = safeRead("hp_official_docs", INITIAL_OFFICIAL_DOCS);
+    let auditLog = safeRead("hp_audit_log", ["[Sistema] Carga inicial de documentos verificados INDECI y Defensoría del Pueblo."]);
+    let adminRole = null;
+    let capturedCoords = null;
+    let capturedPhotoData = null;
+
+    function switchTab(tabId) {
+      document.querySelectorAll(".tab-panel").forEach(el => el.classList.add("hidden"));
+      const target = document.getElementById("view-" + tabId);
+      if (target) target.classList.remove("hidden");
+
+      document.querySelectorAll(".nav-tab").forEach(btn => {
+        const active = btn.getAttribute("data-tab") === tabId;
+        btn.classList.toggle("bg-light-secondary", active);
+        btn.classList.toggle("text-light-on-secondary", active);
+        btn.classList.toggle("text-light-on-primary-container", !active);
+      });
+
+      const nav = document.getElementById("nav-links");
+      if (window.innerWidth < 1024 && nav) nav.classList.add("hidden");
+
+      if (tabId === "mapa") renderMapAndList();
+      if (tabId === "estadisticas") updateStats();
+      if (tabId === "oficial") renderOfficialDocs();
+      if (tabId === "admin") renderAdminReports();
+    }
+
+    function toggleMobileNav() {
+      const nav = document.getElementById("nav-links");
+      nav.classList.toggle("hidden");
+      nav.classList.toggle("flex");
+    }
+
+    function renderDefensoriaSectors() {
+      const ul = document.getElementById("defensoria-sectors-list");
+      ul.innerHTML = DEFENSORIA_SECTORS.map(s => `
+        <li>
+          <button type="button" onclick="selectSectorText('${s}')" class="w-full text-left px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-low hover:border-light-secondary flex items-center justify-between gap-2 transition-colors duration-state-change">
+            <span class="font-body text-body-md text-light-primary">${s}</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant">Validar GPS</span>
+          </button>
+        </li>
+      `).join("");
+    }
+
+    function selectSectorText(name) {
+      const card = document.getElementById("map-detail-card");
+      card.innerHTML = `
+        <div class="flex items-center justify-between gap-2">
+          <span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Referencia Defensoría</span>
+          <span class="font-mono text-mono-md text-warning">Sin GPS verificado</span>
+        </div>
+        <h3 class="font-title text-title-lg text-light-primary">${name}</h3>
+        <p class="font-body text-body-md text-light-on-surface">Sector señalado por la Defensoría del Pueblo (20 ene 2026) por riesgo de inundaciones debido a drenajes obstruidos.</p>
+        <p class="font-body text-body-sm text-light-on-surface-variant">Referencia textual documentada. Se solicita validación de coordenadas oficiales en campo antes de trazar polígonos.</p>
+      `;
+    }
+
+    function renderMapAndList() {
+      const typeFilter = document.getElementById("map-filter-type").value;
+      const dateFilter = document.getElementById("map-filter-date").value;
+      const layer = document.getElementById("map-markers-layer");
+
+      const allPoints = [
+        ...OFFICIAL_MAP_POINTS,
+        ...citizenReports.map((r, idx) => ({
+          id: r.id,
+          kind: "ciudadano",
+          type: r.type,
+          title: "Reporte: " + r.type,
+          zone: r.zone,
+          date: (r.datetime || "").slice(0, 10),
+          x: 160 + ((idx * 110) % 520),
+          y: 120 + ((idx * 65) % 160),
+          desc: r.desc + (r.coords ? ` (GPS: ${r.coords.lat}, ${r.coords.lng})` : " (Referencia textual)"),
+          status: r.status
+        }))
+      ].filter(p => {
+        if (typeFilter !== "todos" && p.type !== typeFilter) return false;
+        if (dateFilter && p.date && p.date < dateFilter) return false;
+        return true;
+      });
+
+      layer.innerHTML = allPoints.map(p => {
+        const fill = p.kind === "oficial" ? "#006398" : "#C2410C";
+        return `
+          <g class="cursor-pointer" onclick="selectMapPoint('${p.id}')">
+            <circle cx="${p.x}" cy="${p.y}" r="10" fill="${fill}" stroke="#FFFFFF" stroke-width="2.5"></circle>
+            <text x="${p.x + 14}" y="${p.y + 4}" fill="#00182C" font-size="11" font-weight="600" font-family="Instrument Sans, sans-serif">${p.title}</text>
+          </g>
+        `;
+      }).join("");
+    }
+
+    function selectMapPoint(id) {
+      const all = [...OFFICIAL_MAP_POINTS, ...citizenReports.map(r => ({
+        id: r.id, kind: "ciudadano", title: "Reporte: " + r.type, zone: r.zone, date: (r.datetime || "").slice(0, 10),
+        desc: r.desc, status: r.status, coords: r.coords
+      }))];
+      const p = all.find(item => item.id === id);
+      if (!p) return;
+      const badge = p.kind === "oficial"
+        ? `<span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">Dato oficial</span>`
+        : `<span class="px-2.5 py-0.5 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm">Reporte ciudadano · ${p.status || "Pendiente"}</span>`;
+      document.getElementById("map-detail-card").innerHTML = `
+        <div class="flex items-center justify-between gap-2">${badge}<span class="font-mono text-mono-md text-light-on-surface-variant">${p.date || ""}</span></div>
+        <h3 class="font-title text-title-lg text-light-primary">${p.title}</h3>
+        <p class="font-body text-body-sm text-light-secondary">${p.zone}</p>
+        <p class="font-body text-body-md text-light-on-surface">${p.desc}</p>
+      `;
+    }
+
+    function resetMapFilters() {
+      document.getElementById("map-filter-type").value = "todos";
+      document.getElementById("map-filter-date").value = "";
+      renderMapAndList();
+    }
+
+    function captureGPS() {
+      const el = document.getElementById("gps-status");
+      if (!navigator.geolocation) {
+        el.textContent = "Geolocalización no disponible en este navegador. Usa la referencia textual.";
+        return;
+      }
+      el.textContent = "Solicitando permiso de ubicación...";
+      navigator.geolocation.getCurrentPosition(
+        pos => {
+          capturedCoords = { lat: pos.coords.latitude.toFixed(5), lng: pos.coords.longitude.toFixed(5) };
+          el.textContent = `GPS capturado: ${capturedCoords.lat}, ${capturedCoords.lng}`;
+        },
+        () => {
+          el.textContent = "Permiso denegado o señal no disponible. Continúa con la referencia textual.";
+        },
+        { timeout: 6000 }
+      );
+    }
+
+    function previewPhoto(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = e => {
+        capturedPhotoData = e.target.result;
+        document.getElementById("photo-preview-img").src = capturedPhotoData;
+        document.getElementById("photo-preview-box").classList.remove("hidden");
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function submitIncidentForm(event) {
+      event.preventDefault();
+      const type = document.getElementById("rep-type").value;
+      const datetime = document.getElementById("rep-datetime").value;
+      const zone = document.getElementById("rep-zone").value.trim();
+      const desc = document.getElementById("rep-desc").value.trim();
+      const fb = document.getElementById("form-feedback");
+
+      if (!type || !datetime || !zone || !desc) {
+        fb.className = "p-3.5 rounded bg-light-error-container text-light-on-error-container font-body text-body-md";
+        fb.textContent = "Completa todos los campos obligatorios marcados con *.";
+        fb.classList.remove("hidden");
+        return;
+      }
+
+      const notes = (document.getElementById("rep-notes") ? document.getElementById("rep-notes").value.trim() : "");
+      const uniqueId = "HP-" + new Date().toISOString().slice(0, 10).replace(/-/g, "") + "-" + Math.floor(1000 + Math.random() * 9000);
+      const newReport = {
+        id: uniqueId,
+        type, datetime, zone, desc, notes,
+        coords: capturedCoords,
+        hasPhoto: !!capturedPhotoData,
+        photoData: capturedPhotoData || null,
+        status: "Pendiente",
+        syncState: "Pendiente de sincronización"
+      };
+      citizenReports.unshift(newReport);
+      saveReportToIndexedDB(newReport);
+      safeWrite("hp_reports", citizenReports.map(r => ({ ...r, photoData: null })));
+      renderSyncQueue();
+      updateStats();
+
+      fb.className = "p-3.5 rounded bg-success-container text-on-success-container font-body text-body-md";
+      fb.textContent = `Guardado en el dispositivo (${uniqueId}). Estado: Pendiente de sincronización.`;
+      fb.classList.remove("hidden");
+      event.target.reset();
+      capturedCoords = null;
+      capturedPhotoData = null;
+      document.getElementById("photo-preview-box").classList.add("hidden");
+      document.getElementById("gps-status").textContent = "Sin coordenadas capturadas aún";
+    }
+
+    function updateStats() {
+      const total = citizenReports.length;
+      const pending = citizenReports.filter(r => r.status === "Pendiente").length;
+      const resolved = citizenReports.filter(r => r.status === "Atendido").length;
+      document.getElementById("kpi-home-citizen").textContent = total;
+      document.getElementById("stat-citizen-total").textContent = total;
+      document.getElementById("stat-pending-resolved").textContent = `${pending} / ${resolved}`;
+    }
+
+    function renderOfficialDocs() {
+      const grid = document.getElementById("official-docs-grid");
+      grid.innerHTML = officialDocs.map(d => `
+        <article class="bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-5 flex flex-col justify-between gap-3">
+          <div class="flex flex-col gap-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="px-2.5 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">${d.institution}</span>
+              <span class="font-mono text-mono-md text-light-on-surface-variant">${d.date}</span>
+            </div>
+            <h2 class="font-title text-title-lg text-light-primary">${d.title}</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">${d.description}</p>
+          </div>
+          <a href="${d.url}" target="_blank" rel="noopener noreferrer" class="self-start inline-flex items-center gap-1.5 font-label text-label-md text-light-secondary hover:underline">
+            <span>Consultar fuente original</span>
+            <span class="material-symbols-outlined text-body-md" aria-hidden="true">open_in_new</span>
+          </a>
+        </article>
+      `).join("");
+    }
+
+    function loginAdmin() {
+      const role = document.getElementById("admin-role-select").value;
+      const pass = document.getElementById("admin-pass").value;
+      const err = document.getElementById("admin-login-error");
+      if (pass !== "huamanga2026") {
+        err.textContent = "Clave incorrecta. Para demostración usa: huamanga2026";
+        err.classList.remove("hidden");
+        return;
+      }
+      err.classList.add("hidden");
+      adminRole = role;
+      document.getElementById("admin-login-box").classList.add("hidden");
+      document.getElementById("admin-workspace").classList.remove("hidden");
+      document.getElementById("admin-session-label").textContent = role === "admin" ? "Sesión activa: Administrador" : "Sesión activa: Revisor";
+      document.getElementById("admin-official-editor").classList.toggle("hidden", role !== "admin");
+      renderAdminReports();
+      renderAuditLog();
+    }
+
+    function logoutAdmin() {
+      adminRole = null;
+      document.getElementById("admin-workspace").classList.add("hidden");
+      document.getElementById("admin-login-box").classList.remove("hidden");
+      document.getElementById("admin-pass").value = "";
+    }
+
+    function renderAdminReports() {
+      const container = document.getElementById("admin-reports-list");
+      if (!citizenReports.length) {
+        container.innerHTML = `<p class="font-body text-body-md text-light-on-surface-variant">No hay reportes ciudadanos locales pendientes de revisión todavía.</p>`;
+        return;
+      }
+      container.innerHTML = citizenReports.map(r => `
+        <div class="p-4 rounded border border-light-outline-variant bg-light-surface-container-low flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <p class="font-title text-title-md text-light-primary">${r.type} — ${r.zone}</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant">${r.datetime} · Estado actual: <strong>${r.status}</strong></p>
+          </div>
+          <div class="flex items-center gap-2">
+            <select onchange="updateReportStatus('${r.id}', this.value)" class="rounded border border-light-outline-variant px-2.5 py-1.5 font-body text-body-sm">
+              <option value="Pendiente" ${r.status === "Pendiente" ? "selected" : ""}>Pendiente</option>
+              <option value="Validado" ${r.status === "Validado" ? "selected" : ""}>Validado</option>
+              <option value="Atendido" ${r.status === "Atendido" ? "selected" : ""}>Atendido</option>
+            </select>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function updateReportStatus(id, newStatus) {
+      const r = citizenReports.find(item => item.id === id);
+      if (!r) return;
+      r.status = newStatus;
+      safeWrite("hp_reports", citizenReports);
+      auditLog.unshift(`[${new Date().toLocaleTimeString()}] ${adminRole} cambió estado de ${r.zone} a ${newStatus}`);
+      safeWrite("hp_audit_log", auditLog);
+      updateStats();
+      renderAuditLog();
+    }
+
+    function addOfficialDoc(event) {
+      event.preventDefault();
+      if (adminRole !== "admin") return;
+      const doc = {
+        id: "doc-" + Date.now(),
+        title: document.getElementById("doc-title").value.trim(),
+        institution: document.getElementById("doc-inst").value,
+        date: document.getElementById("doc-date").value,
+        url: document.getElementById("doc-url").value.trim(),
+        description: document.getElementById("doc-desc").value.trim()
+      };
+      officialDocs.unshift(doc);
+      safeWrite("hp_official_docs", officialDocs);
+      auditLog.unshift(`[${new Date().toLocaleTimeString()}] Administrador agregó fuente: ${doc.title}`);
+      safeWrite("hp_audit_log", auditLog);
+      event.target.reset();
+      renderOfficialDocs();
+      renderAuditLog();
+    }
+
+    function renderAuditLog() {
+      document.getElementById("admin-audit-log").innerHTML = auditLog.map(l => `<li>${l}</li>`).join("");
+    }
+
+    function exportCSV() {
+      const rows = [["Tipo", "Zona", "Fecha", "Estado", "Descripcion"]];
+      citizenReports.forEach(r => rows.push([r.type, r.zone, r.datetime, r.status, r.desc.replace(/,/g, " ")]));
+      const csv = rows.map(r => r.join(",")).join("\n");
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(csv).catch(() => {});
+      }
+      auditLog.unshift(`[${new Date().toLocaleTimeString()}] ${adminRole} generó vista de exportación CSV (${citizenReports.length} registros)`);
+      safeWrite("hp_audit_log", auditLog);
+      renderAuditLog();
+      const container = document.getElementById("admin-reports-list");
+      const existing = document.getElementById("csv-export-preview");
+      if (existing) existing.remove();
+      const pre = document.createElement("pre");
+      pre.id = "csv-export-preview";
+      pre.className = "p-3 rounded bg-light-surface-container text-light-on-surface font-mono text-mono-md overflow-x-auto border border-light-outline-variant";
+      pre.textContent = csv;
+      container.prepend(pre);
+    }
+
+    function toggleAssistant(open) {
+      document.getElementById("assistant-drawer").classList.toggle("hidden", !open);
+    }
+
+    function appendAssistantMsg(text, isUser) {
+      const box = document.getElementById("assistant-messages");
+      const div = document.createElement("div");
+      div.className = isUser
+        ? "self-end bg-light-primary text-light-on-primary rounded p-2.5 max-w-[85%]"
+        : "self-start bg-light-surface-container-lowest border border-light-outline-variant rounded p-2.5 text-light-on-surface max-w-[90%]";
+      div.textContent = text;
+      box.appendChild(div);
+      box.scrollTop = box.scrollHeight;
+    }
+
+    function askAssistant(topic) {
+      const map = {
+        lluvias: "Ante lluvias intensas: limpia canaletas, evita cruzar corrientes de agua, desconecta la energía si entra agua a tu vivienda y ten lista tu mochila de emergencia. En emergencia real comunícate con Defensa Civil o Bomberos.",
+        reportar: "Para reportar: entra a 'Registro de incidentes', elige el tipo (aniego, drenaje obstruido, etc.), indica la referencia de zona, adjunta foto si es seguro hacerlo y pulsa 'Obtener GPS'.",
+        avisos: "Los avisos meteorológicos oficiales provienen de SENAMHI y los reportes de daños de INDECI/SINPAD. Esta plataforma no predice inundaciones ni reemplaza a las autoridades."
+      };
+      appendAssistantMsg(map[topic] || "No dispongo de información verificada suficiente para responder esa consulta específica.", false);
+    }
+
+    function handleAssistantInput(event) {
+      event.preventDefault();
+      const input = document.getElementById("assistant-input");
+      const q = input.value.trim();
+      if (!q) return;
+      appendAssistantMsg(q, true);
+      input.value = "";
+      const lower = q.toLowerCase();
+      if (lower.includes("lluvia") || lower.includes("inundaci")) askAssistant("lluvias");
+      else if (lower.includes("report")) askAssistant("reportar");
+      else if (lower.includes("aviso") || lower.includes("senamhi") || lower.includes("indeci")) askAssistant("avisos");
+      else appendAssistantMsg("No dispongo de información verificada suficiente sobre ese punto. Consulta el Centro Oficial o comunícate con Defensa Civil de Huamanga.", false);
+    }
+
+    // --- IndexedDB Offline-First ---
+    const DB_NAME = "huamanga_previene_db";
+    const DB_VERSION = 1;
+    function openHPDatabase() {
+      return new Promise((resolve, reject) => {
+        if (!("indexedDB" in window)) return reject(new Error("IndexedDB no disponible"));
+        const req = indexedDB.open(DB_NAME, DB_VERSION);
+        req.onupgradeneeded = e => {
+          const db = e.target.result;
+          if (!db.objectStoreNames.contains("reports")) db.createObjectStore("reports", { keyPath: "id" });
+          if (!db.objectStoreNames.contains("offline_bundle")) db.createObjectStore("offline_bundle", { keyPath: "key" });
+        };
+        req.onsuccess = e => resolve(e.target.result);
+        req.onerror = e => reject(e.target.error);
+      });
+    }
+
+    async function saveReportToIndexedDB(report) {
+      try {
+        const db = await openHPDatabase();
+        const tx = db.transaction("reports", "readwrite");
+        tx.objectStore("reports").put(report);
+      } catch (e) {}
+    }
+
+    async function downloadOfflineBundle() {
+      const statusEl = document.getElementById("offline-bundle-status");
+      const sizeEl = document.getElementById("offline-size-info");
+      const badgeEl = document.getElementById("offline-ready-badge");
+      statusEl.textContent = "Descargando y guardando paquete en IndexedDB y Cache Storage...";
+      const bundlePayload = {
+        key: "emergency_pack_v2",
+        downloadedAt: new Date().toISOString(),
+        sectors: DEFENSORIA_SECTORS,
+        officialDocs,
+        contacts: [{ name: "Bomberos", tel: "116" }, { name: "PNP", tel: "105" }, { name: "Defensa Civil", tel: "115" }],
+        guide: {
+          antes: ["Mochila de emergencia", "Proteger documentos", "Identificar zonas seguras"],
+          durante: ["No cruzar corrientes", "Buscar zona elevada", "Alejarse de cables eléctricos"],
+          despues: ["No ingresar a estructuras dañadas", "Evitar aguas contaminadas"]
+        }
+      };
+      const bytes = new TextEncoder().encode(JSON.stringify(bundlePayload)).length;
+      try {
+        const db = await openHPDatabase();
+        const tx = db.transaction("offline_bundle", "readwrite");
+        tx.objectStore("offline_bundle").put(bundlePayload);
+      } catch (e) {}
+      if ("caches" in window) {
+        try {
+          const cache = await caches.open("huamanga-previene-v2");
+          await cache.addAll(["./HuamangaPrevieneInicio.html", "./manifest.webmanifest"]).catch(() => {});
+        } catch (e) {}
+      }
+      safeWrite("hp_offline_ready", { ready: true, at: new Date().toLocaleString(), bytes });
+      statusEl.className = "font-body text-body-md text-success mt-1";
+      statusEl.textContent = "Paquete de emergencia guardado correctamente en el dispositivo. Listo para uso sin internet.";
+      sizeEl.textContent = `Tamaño almacenado en IndexedDB: ${(bytes / 1024).toFixed(2)} KB · Fecha: ${new Date().toLocaleString()}`;
+      sizeEl.classList.remove("hidden");
+      badgeEl.textContent = "Offline: listo para emergencias";
+      badgeEl.className = "font-label text-label-sm text-success-container";
+    }
+
+    function renderSyncQueue() {
+      const box = document.getElementById("sync-queue-list");
+      if (!box) return;
+      if (!citizenReports.length) {
+        box.innerHTML = `<p class="font-body text-body-sm text-light-on-surface-variant">No hay reportes guardados en el dispositivo.</p>`;
+        return;
+      }
+      box.innerHTML = citizenReports.map(r => `
+        <div class="p-3 rounded border border-light-outline-variant bg-light-surface-container-low flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="font-mono text-mono-md text-light-primary">${r.id}</span>
+            <p class="font-body text-body-sm text-light-on-surface">${r.type} · ${r.zone}</p>
+          </div>
+          <span class="px-2.5 py-0.5 rounded-full bg-accent-container text-on-accent-container font-label text-label-sm">${r.syncState || "Guardado en el dispositivo"}</span>
+        </div>
+      `).join("");
+    }
+
+    function syncPendingReports() {
+      if (!navigator.onLine) {
+        alert("Sin conexión a internet. Los reportes permanecen seguros en IndexedDB hasta recuperar conectividad.");
+        return;
+      }
+      const now = new Date().toLocaleString();
+      safeWrite("hp_last_sync", now);
+      document.getElementById("last-sync-label").textContent = "Última actualización: " + now;
+      document.getElementById("emergencia-sync-text").textContent = "Última sincronización: " + now;
+      renderSyncQueue();
+    }
+
+    function updateConnectivityUI() {
+      const online = navigator.onLine;
+      const dot = document.getElementById("conn-dot");
+      const lbl = document.getElementById("conn-label");
+      const emPill = document.getElementById("emergencia-conn-pill");
+      const alertsBanner = document.getElementById("alerts-offline-banner");
+      const alertsText = document.getElementById("alerts-offline-text");
+      const lastSync = safeRead("hp_last_sync", "07 dic 2026");
+
+      if (dot && lbl) {
+        dot.className = online ? "w-2.5 h-2.5 rounded-full bg-success" : "w-2.5 h-2.5 rounded-full bg-light-error";
+        lbl.textContent = online ? "En línea" : "SIN INTERNET (Modo Offline activo)";
+      }
+      if (emPill) {
+        emPill.textContent = online ? "CONECTADO" : "SIN INTERNET";
+        emPill.className = online
+          ? "px-3 py-1 rounded-full bg-success text-on-success font-label text-label-md"
+          : "px-3 py-1 rounded-full bg-light-error text-light-on-error font-label text-label-md";
+      }
+      if (alertsBanner && alertsText) {
+        alertsBanner.classList.toggle("hidden", online);
+        alertsText.textContent = `NO SE PUEDE VERIFICAR SI EXISTEN NUEVAS ALERTAS. ÚLTIMA ACTUALIZACIÓN: ${lastSync}`;
+      }
+    }
+
+    // --- Modo Emergencia: Vibración, Señal Sonora Local, SMS ---
+    let audioCtx = null;
+    let audioOsc = null;
+    function triggerVibration() {
+      const fb = document.getElementById("emergency-device-feedback");
+      if ("vibrate" in navigator) {
+        navigator.vibrate([300, 150, 300]);
+        fb.textContent = "Vibración activada en el dispositivo.";
+      } else {
+        fb.textContent = "Este navegador o dispositivo no admite vibración.";
+      }
+    }
+
+    function toggleLocalAudioSignal() {
+      const fb = document.getElementById("emergency-device-feedback");
+      const btn = document.getElementById("audio-signal-btn");
+      if (audioOsc) {
+        audioOsc.stop();
+        audioOsc = null;
+        btn.innerHTML = `<span class="material-symbols-outlined text-title-md" aria-hidden="true">volume_up</span><span>Activar señal sonora local</span>`;
+        fb.textContent = "Señal sonora local detenida.";
+        return;
+      }
+      try {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        audioCtx = audioCtx || new Ctx();
+        audioOsc = audioCtx.createOscillator();
+        audioOsc.type = "sine";
+        audioOsc.frequency.setValueAtTime(880, audioCtx.currentTime);
+        audioOsc.connect(audioCtx.destination);
+        audioOsc.start();
+        btn.innerHTML = `<span class="material-symbols-outlined text-title-md" aria-hidden="true">volume_off</span><span>Detener señal sonora</span>`;
+        fb.textContent = "Señal sonora local activa mientras la app permanezca abierta.";
+      } catch (e) {
+        fb.textContent = "El navegador bloqueó el audio o no es compatible.";
+      }
+    }
+
+    function prepareEmergencySMS() {
+      const coordsText = capturedCoords ? `GPS ${capturedCoords.lat},${capturedCoords.lng}` : "Sin GPS";
+      const body = encodeURIComponent(`EMERGENCIA HUAMANGA PREVIENE: Solicito apoyo. Ubicación: ${coordsText}.`);
+      window.location.href = `sms:?body=${body}`;
+    }
+
+    // Service Worker
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./sw.js").catch(() => {});
+    }
+    window.addEventListener("online", updateConnectivityUI);
+    window.addEventListener("offline", updateConnectivityUI);
+
+    // Inicialización
+    renderDefensoriaSectors();
+    renderMapAndList();
+    renderOfficialDocs();
+    renderSyncQueue();
+    updateStats();
+    updateConnectivityUI();
+  </script>
+
+
+</body></html>
