@@ -10,6 +10,9 @@ if ('serviceWorker' in navigator) {
     onOfflineReady() {
       console.log('Huamanga Previene lista para operar sin conexión.');
     },
+    onRegisterError(err) {
+      console.warn('Registro de Service Worker omitido en este entorno:', err);
+    },
   });
 }
 

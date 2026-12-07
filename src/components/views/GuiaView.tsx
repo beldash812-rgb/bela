@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { BACKPACK_ITEMS, BACKPACK_ITEMS_QU, DEFENSORIA_SECTORS } from '../../data/initialData';
 import { formatSectorName } from '../../i18n';
 import { useLanguage } from '../../i18n/LanguageContext';

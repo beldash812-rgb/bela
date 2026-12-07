@@ -6,7 +6,17 @@ import express from 'express';
 import type { NextFunction, Request, Response } from 'express';
 import { GoogleGenAI, Type } from '@google/genai';
 
-const PORT = 3000;
+function parseCliArg(flag: string): string | undefined {
+  const idx = process.argv.indexOf(flag);
+  if (idx !== -1 && process.argv[idx + 1]) {
+    return process.argv[idx + 1];
+  }
+  const eq = process.argv.find((a) => a.startsWith(`${flag}=`));
+  return eq ? eq.slice(flag.length + 1) : undefined;
+}
+
+const PORT = Number(parseCliArg('--port') || process.env.PORT || 3000);
+const HOST = parseCliArg('--host') || '0.0.0.0';
 const DATA_DIR = path.resolve(process.cwd(), 'data');
 const DB_FILE = path.resolve(DATA_DIR, 'store.json');
 
@@ -987,8 +997,88 @@ app.post('/api/assistant/transcribe', async (req, res) => {
   }
 });
 
+app.use((err: unknown, _req: Request, res: Response, next: NextFunction) => {
+  if (res.headersSent) {
+    next(err);
+    return;
+  }
+  const status =
+    typeof err === 'object' && err !== null && 'status' in err && typeof (err as { status?: number }).status === 'number'
+      ? (err as { status: number }).status
+      : 500;
+  const message = err instanceof Error ? err.message : 'Error interno del servidor.';
+  res.status(status).json({ error: message });
+});
+
 async function startServer() {
   if (process.env.NODE_ENV !== 'production') {
+    if (process.env.DISABLE_HMR === 'true') {
+      app.get('/manifest.webmanifest', (_req, res) => {
+        res.setHeader('Content-Type', 'application/manifest+json; charset=utf-8');
+        res.json({
+          id: '/',
+          name: 'Huamanga Previene',
+          short_name: 'Huamanga',
+          description:
+            'Plataforma offline-first de prevención de inundaciones, reporte ciudadano georreferenciado y emergencia en Huamanga, Ayacucho.',
+          theme_color: '#00182C',
+          background_color: '#FAF9FB',
+          display: 'standalone',
+          start_url: '/',
+          scope: '/',
+          lang: 'es',
+          icons: [
+            { src: '/pwa-192x192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+            { src: '/pwa-512x512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
+            { src: '/pwa-maskable-512x512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+          ],
+        });
+      });
+      app.get('/sw.js', (_req, res) => {
+        res.setHeader('Content-Type', 'application/javascript; charset=utf-8');
+        res.setHeader('Cache-Control', 'no-cache');
+        res.send(`
+const CACHE_NAME = 'huamanga-previene-dev-v1';
+self.addEventListener('install', (event) => {
+  self.skipWaiting();
+});
+self.addEventListener('activate', (event) => {
+  event.waitUntil(self.clients.claim());
+});
+self.addEventListener('fetch', (event) => {
+  const req = event.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (url.origin !== self.location.origin) return;
+  if (url.pathname.startsWith('/api/')) {
+    event.respondWith(
+      fetch(req)
+        .then((res) => {
+          if (res.ok && url.pathname === '/api/bootstrap') {
+            const clone = res.clone();
+            caches.open(CACHE_NAME).then((c) => c.put(req, clone));
+          }
+          return res;
+        })
+        .catch(() => caches.match(req))
+    );
+    return;
+  }
+  event.respondWith(
+    fetch(req)
+      .then((res) => {
+        if (res.ok && (req.mode === 'navigate' || url.pathname.endsWith('.png') || url.pathname.endsWith('.svg'))) {
+          const clone = res.clone();
+          caches.open(CACHE_NAME).then((c) => c.put(req, clone));
+        }
+        return res;
+      })
+      .catch(() => caches.match(req))
+  );
+});
+`.trim());
+      });
+    }
     const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: { middlewareMode: true },
@@ -1003,8 +1093,8 @@ async function startServer() {
     });
   }
 
-  app.listen(PORT, '0.0.0.0', () => {
-    console.log(`Huamanga Previene server running on http://0.0.0.0:${PORT}`);
+  app.listen(PORT, HOST, () => {
+    console.log(`Huamanga Previene server running on http://${HOST}:${PORT}`);
   });
 }
 

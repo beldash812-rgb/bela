@@ -1,4 +1,3 @@
-import { jsPDF } from 'jspdf';
 import { useMemo, useState } from 'react';
 import {
   DEFENSORIA_SECTORS,
@@ -127,7 +126,8 @@ export function EstadisticasView({ citizenReports }: EstadisticasViewProps) {
     URL.revokeObjectURL(url);
   };
 
-  const handleDownloadPDF = () => {
+  const handleDownloadPDF = async () => {
+    const { jsPDF } = await import('jspdf');
     const doc = new jsPDF();
     doc.setFontSize(16);
     doc.text('HUAMANGA PREVIENE — Informe Estadístico', 14, 18);
